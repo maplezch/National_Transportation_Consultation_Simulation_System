@@ -1,0 +1,104 @@
+[
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/main.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/main.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/main.cpp",
+  "output": "CMakeFiles/exp5-4.dir/main.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/addcity.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/addcity.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/addcity.cpp",
+  "output": "CMakeFiles/exp5-4.dir/addcity.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/addtf.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/addtf.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/addtf.cpp",
+  "output": "CMakeFiles/exp5-4.dir/addtf.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/cheapestpath.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/cheapestpath.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/cheapestpath.cpp",
+  "output": "CMakeFiles/exp5-4.dir/cheapestpath.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/delcity.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/delcity.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/delcity.cpp",
+  "output": "CMakeFiles/exp5-4.dir/delcity.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/deltf.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/deltf.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/deltf.cpp",
+  "output": "CMakeFiles/exp5-4.dir/deltf.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/fastpath.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/fastpath.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/fastpath.cpp",
+  "output": "CMakeFiles/exp5-4.dir/fastpath.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/findpath.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/findpath.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/findpath.cpp",
+  "output": "CMakeFiles/exp5-4.dir/findpath.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/globalvariable.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/globalvariable.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/globalvariable.cpp",
+  "output": "CMakeFiles/exp5-4.dir/globalvariable.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/initial.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/initial.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/initial.cpp",
+  "output": "CMakeFiles/exp5-4.dir/initial.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/initialofmapforcity.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/initialofmapforcity.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/initialofmapforcity.cpp",
+  "output": "CMakeFiles/exp5-4.dir/initialofmapforcity.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/leastnodepath.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/leastnodepath.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/leastnodepath.cpp",
+  "output": "CMakeFiles/exp5-4.dir/leastnodepath.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/readtf.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/readtf.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/readtf.cpp",
+  "output": "CMakeFiles/exp5-4.dir/readtf.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/renew.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/renew.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/renew.cpp",
+  "output": "CMakeFiles/exp5-4.dir/renew.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/showpath.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/showpath.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/showpath.cpp",
+  "output": "CMakeFiles/exp5-4.dir/showpath.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/readforu.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/readforu.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/readforu.cpp",
+  "output": "CMakeFiles/exp5-4.dir/readforu.cpp.o"
+},
+{
+  "directory": "/mnt/d/forwsl/sjjg/exp5-4/build",
+  "command": "/usr/bin/c++   -g -o CMakeFiles/exp5-4.dir/initialofmapforcityofadmin.cpp.o -c /mnt/d/forwsl/sjjg/exp5-4/initialofmapforcityofadmin.cpp",
+  "file": "/mnt/d/forwsl/sjjg/exp5-4/initialofmapforcityofadmin.cpp",
+  "output": "CMakeFiles/exp5-4.dir/initialofmapforcityofadmin.cpp.o"
+}
+]
